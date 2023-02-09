@@ -12,3 +12,4 @@ cd ChameleonMini-rebooted
 cd Firmware/ChameleonMini
 make
 ```
+https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Flashing-Linux-(Unix)#flashing-the-reve-rebooted-device
